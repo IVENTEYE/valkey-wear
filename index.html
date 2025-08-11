@@ -4,8 +4,8 @@
     <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Главная</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20250805172004" />
-    <link rel="stylesheet" href="css/style.min.css?_v=20250805172004"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?_v=20250811223906" />
+    <link rel="stylesheet" href="css/style.min.css?_v=20250811223906"/>
 </head>
   <body>
     <div class="wrapper">
@@ -76,7 +76,7 @@
             </button>
           </div>
           <div class="header__cart cart-header">
-            <!-- <div class="cart-header__count">1</div> -->
+            <div class="cart-header__count"></div>
             <button role="button" class="cart-header__btn right-header__btn">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -108,7 +108,13 @@
         </button>
       </div>
       <div class="sidemenu__items items-sidemenu">
-        <div class="items-sidemenu__item">
+        <div class="items-sidemenu__empty empty">
+          <div class="empty__image">
+            <picture><source srcset="img/empty/01.webp" type="image/webp"><img src="img/empty/01.png" alt="Корзина пуста"></picture>
+          </div>
+          <h4 class="empty__title">Корзина пуста</h4>
+        </div>
+        <!-- <div class="items-sidemenu__item">
           <div class="items-sidemenu__image">
             <picture><source srcset="img/cards/01/01.webp" type="image/webp"><img src="img/cards/01/01.jpg" alt="" /></picture>
           </div>
@@ -159,12 +165,14 @@
               </div>
             </div>
           </div>
-        </div>
+        </div> -->
       </div>
       <div class="sidemenu__footer footer-submenu">
         <div class="footer-submenu__total">
           Итог:
-          <span>2290 ₽</span>
+          <div>
+            <span></span> ₽
+          </div>
         </div>
         <div class="footer-submenu__btn btn-submenu">
           <button type="button" class="btn-submenu__item main-button">Оформление заказа</button>
@@ -185,7 +193,7 @@
         </button>
       </div>
       <div class="sidemenu__items items-sidemenu">
-        <div class="items-sidemenu__item">
+        <!-- <article data-pid="1" class="items-sidemenu__item action-card">
           <div class="items-sidemenu__image">
             <picture><source srcset="img/cards/01/01.webp" type="image/webp"><img src="img/cards/01/01.jpg" alt="" /></picture>
           </div>
@@ -204,9 +212,9 @@
               </div>
             </div>
             <div class="info-items__actions actions-info">
-                <button href="popup" class="actions-info__btn main-button popup-link">
-                  Добавить в корзину
-                </button>
+              <button href="popup" class="actions-info__btn main-button popup-link">
+                В корзину
+              </button>
               <div class="actions-info__delete delete-actions">
                 <button class="delete-actions__btn" type="button">
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
@@ -218,7 +226,7 @@
               </div>
             </div>
           </div>
-        </div>
+        </article> -->
       </div>
     </div>
   </aside>
@@ -287,19 +295,19 @@
         <div class="page-marquee marquee-page">
           <div class="marquee-page__container container">
             <div class="marquee-page__content">
-              <p>Становись сильнее с Walkey Wear!</p>
-              <p>Становись сильнее с Walkey Wear!</p>
-              <p>Становись сильнее с Walkey Wear!</p>
-              <p>Становись сильнее с Walkey Wear!</p>
-              <p>Становись сильнее с Walkey Wear!</p>
-              <p>Становись сильнее с Walkey Wear!</p>
+              <p>Становись сильнее с Valkey Wear!</p>
+              <p>Становись сильнее с Valkey Wear!</p>
+              <p>Становись сильнее с Valkey Wear!</p>
+              <p>Становись сильнее с Valkey Wear!</p>
+              <p>Становись сильнее с Valkey Wear!</p>
+              <p>Становись сильнее с Valkey Wear!</p>
             </div>
           </div>
         </div>
         <section class="page__cards cards-page">
           <div class="cards-page__container container">
             <div class="cards-page__items items-cards">
-              <article data-pid="1" class="items-cards__item item-card">
+              <article data-pid="1" class="items-cards__item item-card action-card">
                 <div class="item-card__photos">
                   <div class="item-card__photo">
                     <picture><source srcset="img/cards/01/01.webp" type="image/webp"><img src="img/cards/01/01.jpg" alt="Футболка «Focus»" /></picture>
@@ -312,8 +320,8 @@
                   <div class="body-card__info info-card">
                     <h5 class="info-card__title">Футболка «Focus»</h5>
                     <div class="info-card__cost cost-card">
-                      <span class="cost-card__item cost-card__item--old">2690 ₽</span>
-                      <span class="cost-card__item">2290 ₽</span>
+                      <div class="cost-card__item cost-card__item--old"><span>2690</span> ₽</div>
+                      <div class="cost-card__item"><span>2290</span> ₽</div>
                     </div>
                   </div>
                   <div class="body-card__action action-card">
@@ -332,7 +340,7 @@
                   </button>
                 </div>
               </article>
-              <article data-pid="2" class="items-cards__item item-card">
+              <article data-pid="2" class="items-cards__item item-card action-card">
                 <div class="item-card__photos">
                   <div class="item-card__photo">
                     <picture><source srcset="img/cards/02/02.webp" type="image/webp"><img src="img/cards/02/02.jpg" alt="Зип-худи «Mindset»" /></picture>
@@ -345,8 +353,8 @@
                   <div class="body-card__info info-card">
                     <h5 class="info-card__title">Зип-худи «Mindset»</h5>
                     <div class="info-card__cost cost-card">
-                      <span class="cost-card__item cost-card__item--old">4950 ₽</span>
-                      <span class="cost-card__item">4290 ₽</span>
+                      <div class="cost-card__item cost-card__item--old"><span>4950</span> ₽</div>
+                      <div class="cost-card__item"><span>4290</span> ₽</div>
                     </div>
                   </div>
                   <div class="body-card__action action-card">
@@ -363,7 +371,7 @@
                   <button href="popup" class="buy-card__btn main-button popup-link">Добавить в корзину</button>
                 </div>
               </article>
-              <article data-pid="3" class="items-cards__item item-card">
+              <article data-pid="3" class="items-cards__item item-card action-card">
                 <div class="item-card__photos">
                   <div class="item-card__photo">
                     <picture><source srcset="img/cards/01/01.webp" type="image/webp"><img src="img/cards/01/01.jpg" alt="Футболка «Focus»" /></picture>
@@ -376,8 +384,8 @@
                   <div class="body-card__info info-card">
                     <h5 class="info-card__title">Футболка «Focus»</h5>
                     <div class="info-card__cost cost-card">
-                      <span class="cost-card__item cost-card__item--old">2690 ₽</span>
-                      <span class="cost-card__item">2290 ₽</span>
+                      <div class="cost-card__item cost-card__item--old"><span>2690</span> ₽</div>
+                      <div class="cost-card__item"><span>2290</span> ₽</div>
                     </div>
                   </div>
                   <div class="body-card__action action-card">
@@ -394,7 +402,7 @@
                   <button href="popup" class="buy-card__btn main-button popup-link">Добавить в корзину</button>
                 </div>
               </article>
-              <article data-pid="4" class="items-cards__item item-card">
+              <article data-pid="4" class="items-cards__item item-card action-card">
                 <div class="item-card__photos">
                   <div class="item-card__photo">
                     <picture><source srcset="img/cards/01/01.webp" type="image/webp"><img src="img/cards/01/01.jpg" alt="Футболка «Focus»" /></picture>
@@ -407,8 +415,8 @@
                   <div class="body-card__info info-card">
                     <h5 class="info-card__title">Футболка «Focus»</h5>
                     <div class="info-card__cost cost-card">
-                      <span class="cost-card__item cost-card__item--old">2690 ₽</span>
-                      <span class="cost-card__item">2290 ₽</span>
+                      <div class="cost-card__item cost-card__item--old"><span>2690</span> ₽</div>
+                      <div class="cost-card__item"><span>2290</span> ₽</div>
                     </div>
                   </div>
                   <div class="body-card__action action-card">
@@ -425,7 +433,7 @@
                   <button href="popup" class="buy-card__btn main-button popup-link">Добавить в корзину</button>
                 </div>
               </article>
-              <article data-pid="5" class="items-cards__item item-card">
+              <article data-pid="5" class="items-cards__item item-card action-card">
                 <div class="item-card__photos">
                   <div class="item-card__photo">
                     <picture><source srcset="img/cards/01/01.webp" type="image/webp"><img src="img/cards/01/01.jpg" alt="Футболка «Focus»" /></picture>
@@ -438,8 +446,8 @@
                   <div class="body-card__info info-card">
                     <h5 class="info-card__title">Футболка «Focus»</h5>
                     <div class="info-card__cost cost-card">
-                      <span class="cost-card__item cost-card__item--old">2690 ₽</span>
-                      <span class="cost-card__item">2290 ₽</span>
+                      <div class="cost-card__item cost-card__item--old"><span>2690</span> ₽</div>
+                      <div class="cost-card__item"><span>2290</span> ₽</div>
                     </div>
                   </div>
                   <div class="body-card__action action-card">
@@ -456,7 +464,7 @@
                   <button href="popup" class="buy-card__btn main-button popup-link">Добавить в корзину</button>
                 </div>
               </article>
-              <article data-pid="6" class="items-cards__item item-card">
+              <article data-pid="6" class="items-cards__item item-card action-card">
                 <div class="item-card__photos">
                   <div class="item-card__photo">
                     <picture><source srcset="img/cards/01/01.webp" type="image/webp"><img src="img/cards/01/01.jpg" alt="Футболка «Focus»" /></picture>
@@ -469,8 +477,8 @@
                   <div class="body-card__info info-card">
                     <h5 class="info-card__title">Футболка «Focus»</h5>
                     <div class="info-card__cost cost-card">
-                      <span class="cost-card__item cost-card__item--old">2690 ₽</span>
-                      <span class="cost-card__item">2290 ₽</span>
+                      <div class="cost-card__item cost-card__item--old"><span>2690</span> ₽</div>
+                      <div class="cost-card__item"><span>2290</span> ₽</div>
                     </div>
                   </div>
                   <div class="body-card__action action-card">
@@ -491,7 +499,7 @@
           </div>
         </section>
       </main>
-      <div class="popup" id="popup">
+      <div data-pid="" data-size="" class="buy-popup popup" id="popup">
         <div class="popup__container container">
           <div class="popup__body">
             <div class="popup__content">
@@ -576,10 +584,10 @@
                     <p></p>
                     <p></p>
                   </div>
-                  <div class="body-characteristics__btn">
-                    <button type="button" class="buy-card__btn main-button">Добавить в корзину</button>
+                  <div class="body-characteristics__btn btn-characteristics">
+                    <button type="button" class="btn-characteristics__btn main-button">Добавить в корзину</button>
                     <button type="button" class="popup__close close-popup main-button">
-                      Вернуться к товарам
+                      Назад
                     </button>
                   </div>
                 </div>
@@ -588,15 +596,6 @@
           </div>
         </div>
       </div>
-
-      <!-- <div class="popup popup-cart" id="cart-popup">
-          <div class="popup__body popup-cart__body">
-              <div class="popup__content popup-cart__content">
-                  
-                  
-               </div>
-          </div>
-      </div> -->
       <footer class="footer">
     <div class="footer__wrapper">
         <div class="footer__container container">
@@ -642,7 +641,7 @@
 </footer>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20250805172004"></script>
-    <script src="js/app.min.js?_v=20250805172004"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js?_v=20250811223906"></script>
+    <script src="js/app.min.js?_v=20250811223906"></script>
   </body>
 </html>
